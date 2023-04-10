@@ -8,7 +8,3 @@
 
 
 
-Пример структуры хранения файлов в MinIO
-![image](https://user-images.githubusercontent.com/120566121/230826488-1cf49591-a9b6-4c17-9095-e93b2cd3f519.png)
-
-
