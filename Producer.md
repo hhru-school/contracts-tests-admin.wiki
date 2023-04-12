@@ -170,6 +170,8 @@ paths:
                       }
                     }
 ```
+
+```
 {
   "serviceName": "jlogic",
   "expectations": [{
@@ -204,6 +206,4 @@ paths:
     "producerName": "subscriptions" 
   }]
 }
-```
-
 ```
